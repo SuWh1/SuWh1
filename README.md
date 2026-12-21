@@ -1,10 +1,10 @@
-<a href="https://dauren.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lockon-still.png"><img src="./assets/lockon.gif" width="100%" alt="A dithered pixel portrait of Dauren denoises out of green static, then a target box locks onto his face and reads MATCH 98.7%. Next to it: DAUREN APAS, AI engineer, Astana, Kazakhstan."></picture></a>
+<a href="https://dauren.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lockon-still.png"><img src="./assets/lockon.gif" width="100%" alt="A dithered pixel portrait of Dauren denoises out of green static, then a target box locks onto his face and reads MATCH 98.7%. Next to it: DAUREN, AI engineer, Astana, Kazakhstan."></picture></a>
 
 <img src="./assets/stats.svg" width="100%" alt="LeetCode problems solved, GitHub contributions in the last 12 months and 5 hackathon podiums. Refreshed every night.">
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-now-light.svg"><img src="./assets/label-now.svg" width="100%" alt="Now: where I build"></picture>
 
-<img src="./assets/roles.svg" width="100%" alt="AI Engineer at Esep Home since May 2026: a WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8. Software Engineer at DataSci since September 2026: event platforms for DATATHON 2026 and DATA CHALLENGE 2026. Tech Mentor at nFactorial School since September 2026: in Vibe Coding beginners build their own product, in AI for Work professionals automate routine work.">
+<img src="./assets/roles.svg" width="100%" alt="AI Engineer at Esep Home since May 2026: a WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8. Software Engineer at DataSci since September 2026: event platforms for DATATHON 2026 and DATA CHALLENGE 2026. Tech Mentor at nFactorial School since September 2026: in Vibe Coding adults with no coding background build their own product, in AI for Work professionals automate routine work.">
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-podiums-light.svg"><img src="./assets/label-podiums.svg" width="100%" alt="Podiums: 2 × 1st, 2 × 2nd, 1 × 3rd"></picture>
 

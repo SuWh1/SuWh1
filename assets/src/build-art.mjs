@@ -15,7 +15,7 @@ const LOADOUT = [
 const ROLES = [
   ['ESEP HOME', 'AI Engineer', 'May 2026 → now', 'WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8'],
   ['DATASCI', 'Software Engineer', 'Sep 2026 → now', 'Event platforms for DATATHON 2026 and DATA CHALLENGE 2026'],
-  ['NFACTORIAL SCHOOL', 'Tech Mentor', 'Sep 2026 → now', 'Vibe Coding: beginners build their own product. AI for Work: professionals automate routine'],
+  ['NFACTORIAL SCHOOL', 'Tech Mentor', 'Sep 2026 → now', 'Vibe Coding: adults build their own product. AI for Work: professionals automate routine'],
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const svg = (w, h, body) => '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" font-family="' + MONO + '">' + body + '</svg>\n';
