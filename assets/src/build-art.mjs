@@ -16,7 +16,6 @@ const ROLES = [
   ['ESEP HOME', 'AI Engineer', 'May 2026 → now', 'WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8'],
   ['DATASCI', 'Software Engineer', 'Sep 2026 → now', 'Event platforms for DATATHON 2026 and DATA CHALLENGE 2026'],
   ['NFACTORIAL SCHOOL', 'Tech Mentor', 'May 2026 → now', '6 batches mentored, every student ships a full product'],
-  ['ACM@NU', 'Software Engineer', 'Aug 2025 → Jul 2026', '6 event sites in three languages, 3,500+ registrations'],
 ];
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const svg = (w, h, body) => '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" font-family="' + MONO + '">' + body + '</svg>\n';
@@ -61,7 +60,7 @@ function loadout(t) {
   return svg(W, H, b);
 }
 
-const LABELS = { experience: ['EXPERIENCE', 'where I build'], podiums: ['PODIUMS', 'click a card to open the repo'], loadout: ['LOADOUT', 'what I ship with'] };
+const LABELS = { now: ['NOW', 'where I build'], podiums: ['PODIUMS', 'click a card to open the repo'], loadout: ['LOADOUT', 'what I ship with'] };
 for (const [key, [title, note]] of Object.entries(LABELS)) {
   writeFileSync(new URL('label-' + key + '.svg', DIR), label(title, note, THEMES.dark));
   writeFileSync(new URL('label-' + key + '-light.svg', DIR), label(title, note, THEMES.light));
