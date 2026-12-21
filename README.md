@@ -20,6 +20,6 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-loadout-light.svg"><img src="./assets/label-loadout.svg" width="100%" alt="Loadout: what I ship with"></picture>
 
-<img src="./assets/loadout.svg" width="100%" alt="Languages: Python, Go, TypeScript, C++. AI and agents: OpenAI SDK, Google ADK, LangGraph, RAG, Embeddings, Gemini, Veo 3.1. ML and vision: PyTorch, SDXL, LoRA, CLIP, LightGBM. Backend: FastAPI, NestJS, Celery, BullMQ. Frontend: React, Next.js, Vite, Tailwind, Zustand, TanStack, R3F. Databases: PostgreSQL, Redis, pgvector. Cloud and DevOps: AWS, Azure, GCP, Docker, Nginx, GitHub Actions, DigitalOcean, CI/CD.">
+<img src="./assets/loadout.svg" width="100%" alt="Agents and RAG: LangGraph, Google ADK, OpenAI, Gemini, RAG, pgvector. ML and vision: PyTorch, SDXL, LoRA, CLIP, LightGBM. Backend: Python, FastAPI, NestJS, Go, PostgreSQL, Redis. Ship: Docker, GCP, GitHub Actions, React, Next.js.">
 
 <samp><a href="https://dauren.dev">dauren.dev</a> · <a href="https://linkedin.com/in/dauren-apas">linkedin</a> · <a href="https://gitlab.com/SuWh1">gitlab</a> · <a href="https://leetcode.com/u/ddaurenn/">leetcode</a> · <a href="mailto:apasdauren70@gmail.com">email</a> · <a href="./resume.pdf">cv</a></samp>

@@ -7,13 +7,10 @@ const THEMES = {
   light: { accent: '#1a7f37', mute: '#59636e', line: '#d1d9e0' },
 };
 const LOADOUT = [
-  ['LANGUAGES', ['Python', 'Go', 'TypeScript', 'C++']],
-  ['AI & AGENTS', ['OpenAI SDK', 'Google ADK', 'LangGraph', 'RAG', 'Embeddings', 'Gemini', 'Veo 3.1']],
+  ['AGENTS & RAG', ['LangGraph', 'Google ADK', 'OpenAI', 'Gemini', 'RAG', 'pgvector']],
   ['ML & VISION', ['PyTorch', 'SDXL', 'LoRA', 'CLIP', 'LightGBM']],
-  ['BACKEND', ['FastAPI', 'NestJS', 'Celery', 'BullMQ']],
-  ['FRONTEND', ['React', 'Next.js', 'Vite', 'Tailwind', 'Zustand', 'TanStack', 'R3F']],
-  ['DATABASES', ['PostgreSQL', 'Redis', 'pgvector']],
-  ['CLOUD & DEVOPS', ['AWS', 'Azure', 'GCP', 'Docker', 'Nginx', 'GitHub Actions', 'DigitalOcean', 'CI/CD']],
+  ['BACKEND', ['Python', 'FastAPI', 'NestJS', 'Go', 'PostgreSQL', 'Redis']],
+  ['SHIP', ['Docker', 'GCP', 'GitHub Actions', 'React', 'Next.js']],
 ];
 const ROLES = [
   ['ESEP HOME', 'AI Engineer', 'May 2026 → now', 'WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8'],
