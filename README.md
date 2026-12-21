@@ -2,9 +2,9 @@
 
 <img src="./assets/stats.svg" width="100%" alt="LeetCode problems solved, GitHub contributions in the last 12 months and 5 hackathon podiums. Refreshed every night.">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-now-light.svg"><img src="./assets/label-now.svg" width="100%" alt="Now: where I build"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-experience-light.svg"><img src="./assets/label-experience.svg" width="100%" alt="Experience: where I build"></picture>
 
-<img src="./assets/roles.svg" width="100%" alt="AI Engineer at Esep Home since 2026: a WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8. Software Engineer at DataSci since 2026: event platforms for DATATHON 2026 and DATA CHALLENGE 2026. Tech Mentor at nFactorial School since 2026: 6 batches, every student ships a full product. Software Engineer at ACM@NU 2025 to 2026: 6 event sites in three languages, 3,500+ registrations.">
+<img src="./assets/roles.svg" width="100%" alt="AI Engineer at Esep Home since May 2026: a WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8. Software Engineer at DataSci since September 2026: event platforms for DATATHON 2026 and DATA CHALLENGE 2026. Tech Mentor at nFactorial School since May 2026: 6 batches, every student ships a full product. Software Engineer at ACM@NU from August 2025 to July 2026: 6 event sites in three languages, 3,500+ registrations.">
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-podiums-light.svg"><img src="./assets/label-podiums.svg" width="100%" alt="Podiums: 2 × 1st, 2 × 2nd, 1 × 3rd"></picture>
 
