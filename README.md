@@ -1,60 +1,25 @@
-# Dauren Apas <sub><sub>Software Engineer</sub></sub>
+<a href="https://dauren.dev"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/lockon-still.png"><img src="./assets/lockon.gif" width="100%" alt="A dithered pixel portrait of Dauren denoises out of green static, then a target box locks onto his face and reads MATCH 98.7%. Next to it: DAUREN APAS, AI engineer, Astana, Kazakhstan."></picture></a>
 
-## Currently
-- Software Engineer @ Esep Home - ops platform
-- Software Engineer @ ACM@NU - shipped 6 event sites, 3,500+ registrations
-- Software Engineer @ DataSci - shipped 2 event sites, 2,000+ registrations
+<img src="./assets/stats.svg" width="100%" alt="LeetCode problems solved, GitHub contributions in the last 12 months and 5 hackathon podiums. Refreshed every night.">
 
-## Hackathons
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-now-light.svg"><img src="./assets/label-now.svg" width="100%" alt="Now: where I build"></picture>
 
-### 🥇 HackNU 2025 — 1st place
-<a href="https://github.com/SuWh1/SexyAldarKose"><img align="right" src="https://img.shields.io/badge/AldarKose-8957e5?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="./assets/roles.svg" width="100%" alt="AI Engineer at Esep Home since 2026: a WhatsApp agent with RAG cut manager messages per order from 7.2 to 1.8. Software Engineer at DataSci since 2026: event platforms for DATATHON 2026 and DATA CHALLENGE 2026. Tech Mentor at nFactorial School since 2026: 6 batches, every student ships a full product. Software Engineer at ACM@NU 2025 to 2026: 6 event sites in three languages, 3,500+ registrations.">
 
-Higgsfield ML case, out of **400+ teams**
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-podiums-light.svg"><img src="./assets/label-podiums.svg" width="100%" alt="Podiums: 2 × 1st, 2 × 2nd, 1 × 3rd"></picture>
 
-### 🥈 Decentrathon 2026 — 2nd place
-<a href="https://github.com/SuWh1/SuWh1/blob/main/private.md"><img align="right" src="https://img.shields.io/badge/Legal%20Richard%20%C2%B7%20private-8957e5?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/SuWh1/SexyAldarKose"><img src="./assets/podium-1-aldarkose.png" width="100%" alt="1st at HackNU 2025, 400+ teams, 300,000 ₸: AldarKöse, an AI storyboard generator for a Kazakh folk hero. SDXL + LoRA fine-tune with 85%+ face consistency. SDXL, LoRA, GPT-4, FastAPI."></a>
 
-inDrive case on legislative entropy, **5,500+ participants**
+<a href="https://github.com/imlostfromlight/polka_ai"><img src="./assets/podium-2-metrix.png" width="100%" alt="1st of 295 at Xcelerate 2026, Metrix case: Metrix planner tells sales reps which product to place in which of 3,000 stores. Failed placements fell from 37% to 7%. Python, EM, Gaussian votes."></a>
 
-### 🥈 De-Vibed Hackathon — 2nd place
-<a href="https://github.com/Dimkaghb/Hacathon"><img align="right" src="https://img.shields.io/badge/Axel-21262d?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Dimkaghb/Hacathon"><img src="./assets/podium-3-axel.png" width="100%" alt="2nd at De-Vibed 2026, 150+ teams, 300,000 ₸: Axel, a node-based AI video platform with consistent characters. Face-consistent chained clips on Veo 3.1. Next.js, Celery, Google Veo 3.1."></a>
 
-Command Center, out of **150+ teams**
+<a href="./private.md"><img src="./assets/podium-4-legal-richard.png" width="100%" alt="2nd at Decentrathon 2026, 5,500+ people, advanced to nationals: Legal Richard, multi-agent RAG over Kazakhstan's laws that cites the article. Hybrid pgvector + BM25 over 30,670 chunks. LangGraph, pgvector, React 19."></a>
 
-### 🥉 Terricon Valley — 3rd place
-<a href="https://github.com/SuWh1/richard-med"><img align="right" src="https://img.shields.io/badge/richard--med-21262d?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/SuWh1/richard-med"><img src="./assets/podium-5-richard-med.png" width="100%" alt="3rd at Terricon Valley, 150+ teams, 100,000 ₸: Richard Med, clinic price comparison, Aviasales for medicine. A 1,281-service catalog matched with pgvector. FastAPI, pgvector, Leaflet."></a>
 
-Healthcare platform, out of **150+ teams**
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/label-loadout-light.svg"><img src="./assets/label-loadout.svg" width="100%" alt="Loadout: what I ship with"></picture>
 
----
+<img src="./assets/loadout.svg" width="100%" alt="Languages: Python, Go, TypeScript, C++. AI and agents: OpenAI SDK, Google ADK, LangGraph, RAG, Embeddings, Gemini, Veo 3.1. ML and vision: PyTorch, SDXL, LoRA, CLIP, LightGBM. Backend: FastAPI, NestJS, Celery, BullMQ. Frontend: React, Next.js, Vite, Tailwind, Zustand, TanStack, R3F. Databases: PostgreSQL, Redis, pgvector. Cloud and DevOps: AWS, Azure, GCP, Docker, Nginx, GitHub Actions, DigitalOcean, CI/CD.">
 
-### Languages
-
-<img width="87" alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54"/> <img width="56" alt="Go" src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=flat-square&logo=go&logoColor=white"/> <img width="113" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white"/> <img width="69" alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-
-### Backend
-
-<img width="90" alt="FastAPI" src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi"/> <img width="85" alt="NestJS" src="https://img.shields.io/badge/NestJS-%23E0234E.svg?style=flat-square&logo=nestjs&logoColor=white"/> <img width="82" alt="Celery" src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white"/> <img width="64" alt="BullMQ" src="https://img.shields.io/badge/BullMQ-EA4335?style=flat-square&logoColor=white"/>
-
-### Frontend
-
-<img width="77" alt="React" src="https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB"/> <img width="87" alt="Next.js" src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white"/> <img width="64" alt="Vite" src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white"/> <img width="95" alt="TailwindCSS" src="https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white"/> <img width="72" alt="Zustand" src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logoColor=white"/> <img width="79" alt="TanStack" src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logoColor=white"/>
-
-### Databases
-
-<img width="118" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white"/> <img width="74" alt="Redis" src="https://img.shields.io/badge/Redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white"/> <img width="100" alt="pgvector" src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-
-### Cloud & DevOps
-
-<img width="46" alt="AWS" src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat-square&logo=amazon-aws&logoColor=white"/> <img width="53" alt="Azure" src="https://img.shields.io/badge/Azure-%230072C6.svg?style=flat-square&logo=microsoftazure&logoColor=white"/> <img width="66" alt="GCP" src="https://img.shields.io/badge/GCP-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white"/> <img width="87" alt="Docker" src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white"/> <img width="77" alt="Nginx" src="https://img.shields.io/badge/Nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white"/> <img width="142" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white"/> <img width="126" alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white"/> <img width="79" alt="CI/CD" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-
-### AI
-
-<img width="103" alt="OpenAI" src="https://img.shields.io/badge/OpenAI_SDK-412991?style=flat-square&logo=openai&logoColor=white"/> <img width="121" alt="Google ADK" src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white"/> <img width="92" alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white"/> <img width="100" alt="Embeddings" src="https://img.shields.io/badge/Embeddings-6C63FF?style=flat-square&logoColor=white"/> <img width="43" alt="RAG" src="https://img.shields.io/badge/RAG-FF6F00?style=flat-square&logoColor=white"/>
-
----
-
-**Links**
-
-<a href="https://linkedin.com/in/dauren-apas"><img width="74" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white"/></a> <a href="https://gitlab.com/SuWh1"><img width="82" alt="GitLab" src="https://img.shields.io/badge/GitLab-%23FC6D26.svg?style=flat-square&logo=gitlab&logoColor=white"/></a> <a href="https://leetcode.com/u/ddaurenn/"><img width="103" alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white"/></a> <a href="mailto:apasdauren70@gmail.com"><img width="77" alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a> <a href="https://github.com/SuWh1/SuWh1/blob/main/resume.pdf"><img width="56" alt="CV" src="https://img.shields.io/badge/CV-gray?style=flat-square&logo=readme&logoColor=white"/></a>
+<samp><a href="https://dauren.dev">dauren.dev</a> · <a href="https://linkedin.com/in/dauren-apas">linkedin</a> · <a href="https://gitlab.com/SuWh1">gitlab</a> · <a href="https://leetcode.com/u/ddaurenn/">leetcode</a> · <a href="mailto:apasdauren70@gmail.com">email</a> · <a href="./resume.pdf">cv</a></samp>
